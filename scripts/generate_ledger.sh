@@ -2,7 +2,6 @@
 
 maintainer_id="241008922"
 high_value_limit=600
-# CI_TEST_SECRET_MARKER
 target_dir="${1:-batches}"
 
 if [[ ! -d "$target_dir" ]]; then
